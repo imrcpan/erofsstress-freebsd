@@ -138,7 +138,7 @@ jobs:
       - name: Stress prepare
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y fuse
+          sudo apt-get install -y fuse libfuse2
           chmod +x ./*
           chmod +x bin/mkfs.erofs bin/fsck.erofs bin/erofsfuse
           wget https://github.com/imrcpan/erofsstress-freebsd/releases/download/latest/golden.erofs
